@@ -1,51 +1,216 @@
-
 <!DOCTYPE html>
 <html lang="th">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>บริการของเรา - เว็บไซต์ของฉัน</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Prompt', sans-serif;
+            background-color: #fdf5f7;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #ff8fab;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            margin: 0 20px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ffe4ec;
+        }
+
+        /* หัวข้อ */
+        .header {
+            text-align: center;
+            padding: 45px 20px 30px;
+        }
+
+        .header h1 {
+            color: #e75480;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #777;
+            font-size: 17px;
+        }
+
+        /* ส่วนบริการ */
+        .services {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto 40px;
+            display: flex;
+            gap: 25px;
+        }
+
+        .service-box {
+            background-color: white;
+            width: 33.33%;
+            padding: 30px 25px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .service-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .service-box h2 {
+            color: #e75480;
+            font-size: 21px;
+        }
+
+        .service-box p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* ข้อความติดต่อ */
+        .contact {
+            text-align: center;
+            margin: 30px auto 50px;
+        }
+
+        .contact p {
+            color: #666;
+            font-size: 17px;
+        }
+
+        .contact a {
+            color: #e75480;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #ff8fab;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        /* รองรับมือถือ */
+        @media (max-width: 768px) {
+            nav a {
+                margin: 0 8px;
+                font-size: 15px;
+            }
+
+            .services {
+                display: block;
+            }
+
+            .service-box {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <!-- เมนูด้านบน -->
     <nav>
-        <a href="index.html">หน้าแรก</a> |
-        <a href="about.html">เกี่ยวกับเรา</a> |
-        <a href="services.html">บริการของเรา</a> |
+        <a href="index.html">หน้าแรก</a>
+        <a href="about.html">เกี่ยวกับเรา</a>
+        <a href="services.html">บริการของเรา</a>
         <a href="contact.html">ติดต่อเรา</a>
     </nav>
 
-    <hr>
-
     <!-- หัวข้อหลัก -->
-    <h1>บริการของเรา</h1>
+    <section class="header">
+        <h1>บริการของเรา 💗</h1>
+        <p>เรามีบริการครบวงจรสำหรับธุรกิจออนไลน์ของคุณ</p>
+    </section>
 
     <!-- รายละเอียดบริการ -->
-    <p>เรามีบริการครบวงจรสำหรับธุรกิจออนไลน์ของคุณ:</p>
+    <div class="services">
 
-    <ol>
-        <li>
-            <b>การออกแบบเว็บไซต์ (Web Design):</b>
-            ออกแบบหน้าเว็บให้สวยงาม ทันสมัย ใช้งานง่าย ไม่ซับซ้อน
-        </li>
+        <div class="service-box">
+            <div class="service-icon">🎨</div>
 
-        <li>
-            <b>การเขียนโปรแกรม (Web Development):</b>
-            พัฒนาระบบหลังบ้านและฐานข้อมูล โค้ดเข้าใจง่าย ไม่ซับซ้อน
-        </li>
+            <h2>การออกแบบเว็บไซต์</h2>
 
-        <li>
-            <b>การดูแลและปรับปรุงเว็บไซต์ (Maintenance):</b>
-            อัปเดตข้อมูลและดูแลความปลอดภัย คอยดูแลและพัฒนาระบบเสมอ
-        </li>
-    </ol>
+            <p>
+                ออกแบบหน้าเว็บให้สวยงาม ทันสมัย
+                ใช้งานง่าย และไม่ซับซ้อน
+            </p>
+        </div>
+
+        <div class="service-box">
+            <div class="service-icon">💻</div>
+
+            <h2>การเขียนโปรแกรม</h2>
+
+            <p>
+                พัฒนาระบบหลังบ้านและฐานข้อมูล
+                โค้ดเข้าใจง่าย และไม่ซับซ้อน
+            </p>
+        </div>
+
+        <div class="service-box">
+            <div class="service-icon">🔧</div>
+
+            <h2>การดูแลและปรับปรุงเว็บไซต์</h2>
+
+            <p>
+                อัปเดตข้อมูลและดูแลความปลอดภัย
+                คอยดูแลและพัฒนาระบบอยู่เสมอ
+            </p>
+        </div>
+
+    </div>
 
     <!-- ข้อความติดต่อ -->
-    <p>
-        สนใจบริการไหน สามารถกดไปที่หน้า
-        <a href="contact.html">ติดต่อเรา</a>
-        เพื่อสอบถามรายละเอียดได้เลย
-    </p>
+    <div class="contact">
+        <p>
+            สนใจบริการไหน สามารถกดไปที่หน้า
+            <a href="contact.html">ติดต่อเรา</a>
+            เพื่อสอบถามรายละเอียดได้เลย
+        </p>
+    </div>
+
 
 </body>
 </html>

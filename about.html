@@ -2,36 +2,164 @@
 <html lang="th">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>เกี่ยวกับเรา - เว็บไซต์ของฉัน</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Prompt', sans-serif;
+            background-color: #fdf5f7;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #ff8fab;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ffe4ec;
+        }
+
+        /* ส่วนหัว */
+        .header {
+            text-align: center;
+            padding: 45px 20px 30px;
+        }
+
+        .header h1 {
+            color: #e75480;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #777;
+            font-size: 17px;
+        }
+
+        /* เนื้อหา */
+        .content {
+            width: 90%;
+            max-width: 900px;
+            margin: 20px auto 50px;
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .content h2 {
+            color: #e75480;
+            margin-top: 0;
+        }
+
+        .content p {
+            color: #666;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* รายการบริการ */
+        .content ul {
+            padding-left: 25px;
+        }
+
+        .content li {
+            color: #666;
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #ff8fab;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer p {
+            color: white;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* รองรับมือถือ */
+        @media (max-width: 768px) {
+
+            nav a {
+                margin: 0 8px;
+                font-size: 15px;
+            }
+
+            .content {
+                width: 90%;
+                padding: 30px 20px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <!-- เมนูด้านบน -->
     <nav>
-        <a href="index.html">หน้าแรก</a> |
-        <a href="about.html">เกี่ยวกับเรา</a> |
-        <a href="services.html">บริการของเรา</a> |
+        <a href="index.html">หน้าแรก</a>
+        <a href="about.html">เกี่ยวกับเรา</a>
+        <a href="service.html">บริการเรา</a>
         <a href="contact.html">ติดต่อเรา</a>
     </nav>
 
-    <hr>
-
-    <br>
-
     <!-- หัวข้อเกี่ยวกับเรา -->
-    <h1>เกี่ยวกับเรา</h1>
+    <section class="header">
+        <h1>เกี่ยวกับเรา 💗</h1>
+        <p>ทำความรู้จักกับเว็บไซต์และทีมงานของเรา</p>
+    </section>
 
     <!-- ข้อมูลเกี่ยวกับทีมงาน -->
-    <p>
-        เราเป็นทีมผู้พัฒนาเว็บไซต์ที่ชื่นชอบการเขียนโค้ดและการออกแบบ
-    </p>
+    <div class="content">
 
-    <!-- รายการบริการ -->
-    <ul>
-        <li>รับออกแบบเว็บไซต์</li>
-        <li>พัฒนาเว็บแอปพลิเคชัน</li>
-        <li>ให้คำปรึกษาด้านเทคโนโลยี</li>
-    </ul>
+        <h2>เกี่ยวกับเรา</h2>
+
+        <p>
+            เราเป็นทีมผู้พัฒนาเว็บไซต์ที่ชื่นชอบการเขียนโค้ด
+            และการออกแบบเว็บไซต์ โดยมุ่งเน้นการสร้างเว็บไซต์
+            ที่สวยงาม ใช้งานง่าย และตอบโจทย์ความต้องการของผู้ใช้งาน
+        </p>
+
+        <h2>บริการของเรา</h2>
+
+        <ul>
+            <li>รับออกแบบเว็บไซต์</li>
+            <li>พัฒนาเว็บแอปพลิเคชัน</li>
+            <li>ให้คำปรึกษาด้านเทคโนโลยี</li>
+        </ul>
+
+    </div>
+
 
 </body>
 </html>

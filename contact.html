@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -8,26 +7,198 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Prompt', sans-serif;
+            background-color: #fdf5f7;
+            color: #333;
+        }
+
+/* Navbar */
+nav {
+    background-color: #ff8fab;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ffe4ec;
+}
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 45px 20px 30px;
+        }
+
+        .header h1 {
+            margin: 0;
+            color: #e75480;
+            font-size: 36px;
+        }
+
+        .header p {
+            color: #777;
+            font-size: 17px;
+        }
+
+        /* Container */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto 50px;
+            display: flex;
+            gap: 30px;
+        }
+
+        /* Contact information */
+        .contact-info,
+        .contact-form {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-info {
+            width: 45%;
+        }
+
+        .contact-form {
+            width: 55%;
+        }
+
+        h2 {
+            color: #e75480;
+            margin-top: 0;
+        }
+
+        .info-item {
+            margin-bottom: 22px;
+        }
+
+        .info-item strong {
+            color: #444;
+            font-size: 17px;
+        }
+
+        .info-item p {
+            margin: 5px 0 0;
+            color: #777;
+        }
+
+        /* Form */
+        input,
+        textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Prompt', sans-serif;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 140px;
+            resize: vertical;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #ff8fab;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            border-radius: 8px;
+            background-color: #ff8fab;
+            color: white;
+            font-family: 'Prompt', sans-serif;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #e75480;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            background-color: #ff8fab;
+            color: white;
+            padding: 15px;
+        }
+
+        .footer p {
+            margin: 0;
+        }
+
+        /* รองรับมือถือ */
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 15px 10px;
+            }
+
+            .navbar a {
+                margin: 0 8px;
+                font-size: 15px;
+            }
+
+            .container {
+                width: 90%;
+                display: block;
+            }
+
+            .contact-info,
+            .contact-form {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <nav class="navbar">
+<!-- Navbar -->
+<nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="about.html">เกี่ยวกับเรา</a>
+    <a href="service.html">บริการเรา</a>
+    <a href="contact.html">ติดต่อเรา</a>
+</nav>
 
-        <div>
-            <a href="index.php">หน้าแรก</a>
-            <a href="product.php">สินค้า</a>
-            <a href="contact.php">ติดต่อเรา</a>
-        </div>
-    </nav>
-
+    <!-- Header -->
     <section class="header">
         <h1>ติดต่อเรา 💗</h1>
         <p>เรายินดีให้บริการและตอบทุกข้อสงสัยของคุณ</p>
     </section>
 
+    <!-- เนื้อหา -->
     <div class="container">
 
+        <!-- ข้อมูลการติดต่อ -->
         <div class="contact-info">
             <h2>ข้อมูลการติดต่อ</h2>
 
@@ -53,14 +224,16 @@
 
             <div class="info-item">
                 <strong>💬 Facebook</strong>
-                <p>บ้านขายเค้ก</p>
+              
             </div>
         </div>
 
+        <!-- แบบฟอร์ม -->
         <div class="contact-form">
             <h2>ส่งข้อความถึงเรา</h2>
 
             <form action="" method="POST">
+
                 <input type="text" name="name"
                     placeholder="ชื่อ-นามสกุล" required>
 
@@ -77,14 +250,13 @@
                 <button type="submit" name="send" class="btn">
                     ส่งข้อความ
                 </button>
+
             </form>
         </div>
 
     </div>
 
-    <footer class="footer">
-        <p>© 2026 </p>
-    </footer>
+    <!-- Footer -->
 
 </body>
 </html>

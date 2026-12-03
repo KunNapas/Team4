@@ -2,27 +2,139 @@
 <html lang="th">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>หน้าแรก</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            margin: 0;
+            background-color: #fdf5f7;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #ff8fab;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ffe4ec;
+        }
+
+        /* เนื้อหา */
+        .content {
+            width: 80%;
+            max-width: 1000px;
+            margin: 60px auto;
+            background-color: white;
+            padding: 60px 40px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            color: #e75480;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #666;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        /* ปุ่ม */
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #ff8fab;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .button:hover {
+            background-color: #e75480;
+        }
+
+        /* ส่วนล่าง */
+        footer {
+            background-color: #ff8fab;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer p {
+            color: white;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        /* รองรับมือถือ */
+        @media (max-width: 768px) {
+
+            nav a {
+                margin: 0 8px;
+                font-size: 15px;
+            }
+
+            .content {
+                width: 90%;
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <!-- Navbar -->
     <nav>
-        <a href="index.html">หน้าแรก</a> |
-        <a href="about.html">เกี่ยวกับเรา</a> |
-        <a href="service.html">บริการเรา</a> |
+        <a href="index.html">หน้าแรก</a>
+        <a href="about.html">เกี่ยวกับเรา</a>
+        <a href="service.html">บริการเรา</a>
         <a href="contact.html">ติดต่อเรา</a>
     </nav>
 
-    <hr>
-
     <!-- เนื้อหาหน้าแรก -->
-    <h1>ยินดีต้อนรับสู่เว็บไซต์ของเรา</h1>
+    <div class="content">
+        <h1>ยินดีต้อนรับสู่เว็บไซต์ของเรา 💗</h1>
 
-    <p>
-        เว็บไซต์ของเราจัดทำขึ้นเพื่อให้ข้อมูลเกี่ยวกับบริการ
-        และข้อมูลต่าง ๆ ของเรา
-    </p>
+        <p>
+            เว็บไซต์ของเราจัดทำขึ้นเพื่อให้ข้อมูลเกี่ยวกับบริการ
+            และข้อมูลต่าง ๆ ของเรา
+        </p>
+
+        <a href="about.html" class="button">
+            รู้จักเราเพิ่มเติม
+        </a>
+    </div>
 
 </body>
 </html>
